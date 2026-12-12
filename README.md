@@ -1,0 +1,1 @@
+This repository contains a 2D project with Unity 6.7 LTS (6000.7.0f1) for educational purposes.
